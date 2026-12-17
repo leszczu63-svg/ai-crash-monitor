@@ -1,5 +1,15 @@
 {
- "candidates": {},
+ "candidates": {
+  "3fe6e6": {
+   "date": "2026-12-17",
+   "event": "acquired",
+   "found": "2026-12-17T23:36",
+   "id": "3fe6e6",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Za2tyMkM3cjBBdXJIUEU3R2J5bnlodFNWaGVzSmZnOXRDQ1lhX29yMXR6RzEyR3NMamVOTGhaR28zd1Zrd1pFckNiQWdfMW1RbmNQTUV3TFdKMGtaRi1Z?oc=5",
+   "status": "pending",
+   "title": "Will OpenAI Be Acquired by Microsoft or IPO in 2027? | Bitcoin Collapse & Cyber Stocks Surge｜20VC - finance.biggo.com"
+  }
+ },
  "failure_alerted": [],
  "failures": {
   "h100": 0,
