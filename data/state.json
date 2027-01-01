@@ -39,7 +39,7 @@
  },
  "failure_alerted": [],
  "failures": {
-  "h100": 0,
+  "h100": 1,
   "news": 0,
   "prices": 0
  },
