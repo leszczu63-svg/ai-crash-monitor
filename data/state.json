@@ -37,10 +37,12 @@
    "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeno chips, the Information reports - ET CIO"
   }
  },
- "failure_alerted": [],
+ "failure_alerted": [
+  "h100"
+ ],
  "failures": {
-  "h100": 1,
-  "news": 0,
+  "h100": 2,
+  "news": 1,
   "prices": 0
  },
  "initialized": true,
