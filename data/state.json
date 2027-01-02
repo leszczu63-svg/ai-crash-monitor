@@ -42,7 +42,7 @@
  ],
  "failures": {
   "h100": 2,
-  "news": 1,
+  "news": 0,
   "prices": 0
  },
  "initialized": true,
